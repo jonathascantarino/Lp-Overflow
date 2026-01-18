@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Overflow Company | Em Breve</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;600&display=swap" rel="stylesheet">
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background-color: #050505; /* Aquele preto elegante */
+            color: #ffffff;
+            font-family: 'Manrope', sans-serif;
+            height: 100vh; /* Tela cheia */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .container {
+            padding: 20px;
+            animation: fadeIn 1.5s ease; /* Efeito suave ao abrir */
+        }
+
+        /* Ajuste do tamanho do logo */
+        .logo {
+            width: 220px; /* Ajuste aqui se ficar grande/pequeno */
+            margin-bottom: 30px;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        h1 {
+            font-weight: 600;
+            font-size: 24px;
+            letter-spacing: -0.5px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #666; /* Cinza para dar hierarquia */
+            font-weight: 300;
+            font-size: 16px;
+        }
+
+        /* Animação simples de aparecimento */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img src="logo.png" alt="Overflow Company" class="logo">
+        
+        <h1>Algo novo está sendo construído.</h1>
+        <p>Overflow Company © 2026</p>
+    </div>
+
+</body>
+</html>
